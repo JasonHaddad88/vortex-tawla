@@ -53,7 +53,7 @@ server for you.
 | `sw.js` | Offline cache |
 | `manifest.webmanifest` | Install metadata |
 | `assets/img/leaves.svg` | Ghost-leaf tile, used as a CSS mask by the Bamboo theme |
-| `assets/img/carbon.svg` | 2/2 twill carbon weave, used by the GTX theme |
+| `assets/img/carbon-weave.png` | The carbon weave of Vortex CARBON, used by the GTX theme |
 | `tools/make_icons.py` | Regenerates the PNG icons from source |
 | `tools/test_sw.js` | 27 service-worker assertions, run under Node |
 | `tools/bench_ai.js` | Head-to-head AI strength test with duplicate dice |

@@ -617,7 +617,7 @@
     /* specular highlight, put back on top: the weave alone flattens the
        disc into a printed circle */
     radial-gradient(circle at 34% 30%, rgba(255, 255, 255, .28), rgba(255, 255, 255, 0) 46%),
-    url("../img/carbon.svg") 0 0 / 13px 13px repeat,
+    url("../img/carbon-weave.png") 0 0 / 256px 256px repeat,
     radial-gradient(circle at 34% 30%, var(--chk-b-hi), var(--chk-b) 62%, var(--chk-b-lo));
   background-blend-mode: screen, overlay, normal;
 }
